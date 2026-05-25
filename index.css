@@ -1,0 +1,45 @@
+* {
+    margin: 10px auto;
+    text-align: center;
+}
+
+#overall-ctn {
+    width: 700px;
+    height: 600;
+    background-color: #E8D6CB;
+    border: 5px solid #000000;
+    border-radius: 2%;
+}
+
+#title-ctn {
+    width: 500px;
+    height: 250;
+}
+
+.btn {
+    width: 120px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+}
+
+#start-game-btn, #reset-btn {
+    background-color: #EC4354;
+}
+
+#gamble-btn {
+    background-color: #68A357;
+}
+
+#night-btn{
+    background-color: #77B2D2;
+}
+
+h1, p, h3, li{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+span {
+    font-weight: bold;
+}
